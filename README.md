@@ -1,6 +1,4 @@
-I am interested in understanding the structures and functions of various Complex Systems from social networks to biological systems.
-To reach my goal, I use simple models in Statistical Physics and Network Science.
-Recently, I am trying to bring Machine Learning into my research for a better understanding of complex systems and seeking to apply these to solve real-world problems.
+My research explores the interplay between transportation infrastructure, human mobility, and the accessibility of urban amenities. I employ tools from network science, statistical physics, and machine learning to uncover the underlying dynamics that shape mobility patterns and urban accessibility. My work extends to broader topics such as phase transitions and dynamics on networks, unsupervised representation learning, and geospatial data analysis, with the goal of advancing our understanding of various complex systems.
 
 <!---
 danielhankim/danielhankim is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
